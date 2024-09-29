@@ -11,3 +11,4 @@
 1. [gpt4all](https://gpt4all.io/) 可以导入外部知识库
 1. [chatbox](https://chatboxai.app/) 不支持外部数据库，可以直接在线使用,(注意本地模型地址如果不是https可能不行，另外ollama也需要设置 export OLLAMA_ORIGINS=*
 1. [fastgpt](https://fastgpt.cn/zh) 基于 LLM 大模型的开源 AI 知识库构建平台。提供了开箱即用的数据处理、模型调用、RAG 检索、可视化 AI 工作流编排等能力，帮助您轻松构建复杂的 AI 应用。
+1. [open-webui](https://github.com/open-webui/open-webui)
