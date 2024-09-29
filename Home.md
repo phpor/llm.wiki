@@ -2,6 +2,7 @@
 1. [ollama](https://ollama.com/)
 1. [llamafile](https://github.com/Mozilla-Ocho/llamafile) 一个可执行文件，指定模型就能启动一个httpserver
   * 相关参考： https://modelscope.cn/models/bingal/llamafile-models
+  * https://zhuanlan.zhihu.com/p/681096938
 
 ## 大模型客户端
 1. [anythingllm](https://anythingllm.com/)  可以导入外部知识库 参考： 
